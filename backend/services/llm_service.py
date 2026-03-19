@@ -55,6 +55,7 @@ async def generate_chat_response(prompt: str, context: str, marks: str = None):
                 {"role": "user", "content": user_prompt}
             ],
             temperature=0.2,
+            max_tokens=2000,
             stream=True
         )
         
