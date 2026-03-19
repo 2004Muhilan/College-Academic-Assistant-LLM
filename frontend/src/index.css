@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-size: 144%; /* Increases the size of all rem-based Tailwind classes cumulatively by ~44% */
+  }
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+  }
+}

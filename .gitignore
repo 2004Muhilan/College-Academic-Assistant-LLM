@@ -1,0 +1,57 @@
+# ===== General =====
+.DS_Store
+.vscode/
+.idea/
+
+# ===== Environment Variables =====
+.env
+.env.*
+!.env.example
+
+# ===== Backend (Python / FastAPI) =====
+# Virtual Environments
+backend/.venv/
+backend/venv/
+backend/env/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs & Databases
+*.log
+*.sqlite
+*.sqlite3
+*.db
+backend/db/arkengine.db
+
+# Models / Vector DB / Data files
+# (Uncomment the line below if you do NOT want to push the heavy book_chunks JSON files to GitHub)
+# backend/book_chunks/
+
+
+# ===== Frontend (Node / React / Vite) =====
+frontend/node_modules/
+
+# Production build output
+frontend/dist/
+frontend/build/
+frontend/.next/
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Caching
+frontend/.eslintcache
+
+# ===== Old/Deprecated Directories =====
+old_backend/
+old_college-llm-ui/
